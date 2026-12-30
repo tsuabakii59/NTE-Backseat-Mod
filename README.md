@@ -4,7 +4,7 @@ Backseat passenger & autopilot Lua mod for Neverness to Everness (NTE). Lets you
 
 Controls  
 ']': Toggle backseat mode on / off  
-'[': Switch sitting pose: Plan A (relaxed legs + auto backrest recline) / vanilla upright pose  
+'[': Switch sitting pose  
 'CapsLock + ]': Switch between right rear seat / left rear seat  
 '↑' / '↓': Raise / lower rear first-person camera height (tap to step, hold for smooth adjustment)  
 'K': Reset rear camera height to default  
@@ -27,7 +27,7 @@ NTEBackseat v3
 
 快捷键  
 ‘]’：切换后排模式 开 / 关  
-‘[’：切换坐姿：方案 A（舒展 + 自动贴合靠背） / 原版端坐  
+‘[’：切换坐姿  
 ‘CapsLock + ]’：切换右后排 / 左后排  
 ‘↑’ / ‘↓’：升高 / 降低后排第一人称视角高度（点按微调，长按连续升降）  
 ‘K’：重置后排视角高度回默认高度  
