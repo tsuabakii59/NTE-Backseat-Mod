@@ -1,6 +1,6 @@
 NTEBackseat v3
 
-Backseat passenger & autopilot Lua mod for Neverness to Everness (NTE). Lets you move to the rear seat anytime while driving and still turn on the game's built-in autopilot manually.
+Switch to the rear seat while driving and manually turn on autopilot.
 
 Controls  
 ']': Toggle backseat mode on / off  
@@ -23,7 +23,7 @@ Installation (Aurora)
 
 NTEBackseat v3
 
-异环后排乘坐与自动驾驶 Lua Mod，支持驾车时随时切换到后排乘坐，并可正常手动开启游戏原版自动驾驶。
+支持驾驶时切换到后排乘坐，并能手动开启自动驾驶。
 
 快捷键  
 ‘]’：切换后排模式 开 / 关  
